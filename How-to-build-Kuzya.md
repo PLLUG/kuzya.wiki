@@ -7,6 +7,8 @@ Before build Kuzya you need to run Python script `src/generate.py`. This script 
 ###To generate that special file you must follow these steps:
    * open a _**command line**_ on your system (if you installed _Python_), or open a _**Git Bash**_ (if you installed _Git_);
    * go to the folder `src/` in Kuzya project (`cd kuzya/src`);
-   * run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_. > For example: `python generate.py -v 5.7.99`;
+   * run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.
+***
+ For example: `python generate.py -v 5.7.99`;
 
 To build Kuzya in to your system first of all there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).
