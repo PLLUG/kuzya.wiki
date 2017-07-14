@@ -5,9 +5,8 @@
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````$ pwd````````````
 2. Go to another folder, for example:  ````````````$ cd F://QT/SummerCamp````````````
-3. Initialized empty Git repository:  ````````````$ git init````````````
-4. Check the status of the repository:  ````````````$ git status````````````
-5. Clone your repository:  ````````````$ git clone https://github.com/GissAnna/kuzya.git````````````
+3. Check the status of the repository:  ````````````$ git status````````````
+4. Clone your repository:  ````````````$ git clone https://github.com/GissAnna/kuzya.git````````````
 
 ### Second things second — download and іnstall Scintilla
 1. Go to the repository where we have folder "3rdparty":  ````````````$ cd kuzya/3rdparty````````````
@@ -45,7 +44,7 @@
 2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
 
 ***
-# If you were using OS W
+# If you were using Mac OS X
 ![](http://ebay.18004memory.com/ebaypics/logos/applesilver_large.png)
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````$ pwd````````````
