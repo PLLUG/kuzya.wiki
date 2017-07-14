@@ -15,7 +15,7 @@
 
 ### Third things third — run Python script which specified version
 1. Go to the repository where we have former with the file "generate.py", for example:  ````````````$ cd QT/SummerCamp/kuzya/src````````````
-2. Run the file:  ````````````$ python generate.py -v 2.1.12````````````
+2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ````````````$ python generate.py -v 2.1.12````````````
 3. Now you can compile **Kuzya**
 
 
@@ -42,7 +42,7 @@
 
 ### Third things third — run Python script which specified version
 1. Go to the repository where we have a folder with the file "generate.py", for example:  ````````````~$ cd kuzya/src````````````
-2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
+2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ````````````$ python generate.py -v 2.1.12````````````
 3. Now you can compile **Kuzya**
 
 ***
@@ -58,5 +58,5 @@
 
 ### Second things second — run Python script which specified version
 1. Go to the repository where we have a folder with the file "generate.py", for example:  ````````````~$ cd kuzya/src````````````
-2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
+2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ````````````$ python generate.py -v 2.1.12````````````
 3. Now you can compile **Kuzya**
