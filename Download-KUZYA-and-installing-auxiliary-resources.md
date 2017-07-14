@@ -25,9 +25,9 @@
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````~$ pwd````````````
 2. Go to another folder, for example:  ````````````~$ cd QT/SummerCamp````````````
-3. Initialized empty Git repository:  ````````````~$ git init````````````
+3. Clone your repository:  ````````````~$ git clone https://github.com/GissAnna/kuzya.git````````````
 4. Check the status of the repository:  ````````````~$ git status````````````
-5. Clone your repository:  ````````````~$ git clone https://github.com/GissAnna/kuzya.git````````````
+
 
 ### Second things second — download and іnstall Scintilla
 1. Go to the repository where we have folder "3rdparty":  ````````````~$ cd kuzya/3rdparty````````````
@@ -43,6 +43,7 @@
 ### Third things third — run Python script which specified version
 1. Go to the repository where we have a folder with the file "generate.py", for example:  ````````````~$ cd kuzya/src````````````
 2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
+3. Now you can compile **Kuzya**
 
 ***
 # If you were using Mac OS X
@@ -50,6 +51,12 @@
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````$ pwd````````````
 2. Go to another folder, for example:  ````````````$ cd F://QT/SummerCamp````````````
-3. Initialized empty Git repository:  ````````````$ git init````````````
+3. Clone your repository:  ````````````$ git clone https://github.com/GissAnna/kuzya.git````````````
 4. Check the status of the repository:  ````````````$ git status````````````
-5. Clone your repository:  ````````````$ git clone https://github.com/GissAnna/kuzya.git````````````
+
+
+
+### Third things third — run Python script which specified version
+1. Go to the repository where we have a folder with the file "generate.py", for example:  ````````````~$ cd kuzya/src````````````
+2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
+3. Now you can compile **Kuzya**
