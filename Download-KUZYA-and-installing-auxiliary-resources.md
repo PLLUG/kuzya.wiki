@@ -47,3 +47,9 @@
 ***
 # If you were using OS W
 ![](http://ebay.18004memory.com/ebaypics/logos/applesilver_large.png)
+### First things first — download application program Kuzya
+1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````$ pwd````````````
+2. Go to another folder, for example:  ````````````$ cd F://QT/SummerCamp````````````
+3. Initialized empty Git repository:  ````````````$ git init````````````
+4. Check the status of the repository:  ````````````$ git status````````````
+5. Clone your repository:  ````````````$ git clone https://github.com/GissAnna/kuzya.git````````````
