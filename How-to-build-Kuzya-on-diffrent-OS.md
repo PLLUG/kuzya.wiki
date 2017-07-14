@@ -1,3 +1,5 @@
+![](https://github.com/PLLUG/kuzya/blob/development/src/images/Kuzya_about.png)
+
 ***
 # If you were using OS Windows 
 ![](https://betanews.com/wp-content/uploads/2012/11/Windows-8-logo-300x300.png)
@@ -18,6 +20,7 @@
 2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ````````````$ python generate.py -v 2.1.12````````````
 3. Now you can compile **Kuzya**
 
+To build Kuzya in to your system first of all there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).
 
 ***
 # If you were using OS Linux
