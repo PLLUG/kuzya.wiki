@@ -16,6 +16,7 @@
 ### Third things third — run Python script which specified version
 1. Go to the repository where we have former with the file "generate.py", for example:  ````````````$ cd QT/SummerCamp/kuzya/src````````````
 2. Run the file:  ````````````$ python generate.py -v 2.1.12````````````
+3. Now you can compile **Kuzya**
 
 
 ***
