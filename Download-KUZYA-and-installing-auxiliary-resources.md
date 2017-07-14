@@ -44,3 +44,6 @@
 1. Go to the repository where we have a folder with the file "generate.py", for example:  ````````````~$ cd kuzya/src````````````
 2. Run the file:  ````````````~$ python generate.py -v 2.1.12````````````
 
+***
+# If you were using OS W
+![](http://ebay.18004memory.com/ebaypics/logos/applesilver_large.png)
