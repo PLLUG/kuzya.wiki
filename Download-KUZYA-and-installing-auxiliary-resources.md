@@ -47,7 +47,7 @@
 
 ***
 # If you were using Mac OS X
-![](https://www.apple.com/euro/osx/h/generic/images/og.jpg?201602040505)
+![](https://cdn1.macworld.co.uk/cmsdata/features/3499802/Mavericks-800_thumb800.jpg)
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ````````````$ pwd````````````
 2. Go to another folder, for example:  ````````````$ cd F://QT/SummerCamp````````````
