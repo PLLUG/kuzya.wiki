@@ -45,8 +45,12 @@ To build Kuzya in your system, first of all, there should be installed Qt 5.8, Q
 
 ### Third things third — run Python script which specified version
 1. Go to the repository where we have a folder with the file "generate.py", for example:  ```~$ cd kuzya/src```
-2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ```$ python generate.py -v 2.1.12```
+2. Run the ```generate.py``` with key ```-v``` and number build _(MAJ.MIN.MIC)_.  For example:  ```$ python generate.py -v 2.1.12```
 3. Now you can compile **Kuzya**
+4. Run ```qmake```
+5. Used for compiling code: ```~$make -j 4 ```
+6. Install the Scintilla: ```~$sudo make install```
+7. Run ***Kuzya***
 
 ***
 # If you were using Mac OS X
