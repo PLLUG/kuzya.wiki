@@ -4,7 +4,7 @@
 # If you were using OS Windows 
 ![](https://betanews.com/wp-content/uploads/2012/11/Windows-8-logo-300x300.png)
 
-## To build Kuzya in your system, first of all, there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).
+**To build Kuzya in your system, first of all, there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).**
 
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ```$ pwd```
