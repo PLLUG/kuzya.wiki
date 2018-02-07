@@ -4,6 +4,8 @@
 # If you were using OS Windows 
 ![](https://betanews.com/wp-content/uploads/2012/11/Windows-8-logo-300x300.png)
 
+**To build Kuzya in your system, first of all, there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).************
+
 ### First things first — download application program Kuzya
 1. Come in Git Bash and enter the command for know which folder you are working on:  ```$ pwd```
 2. Go to another folder, for example:  ```$ cd F://QT/SummerCamp```
@@ -20,8 +22,6 @@
 1. Go to the repository where we have former with the file "generate.py", for example:  ```$ cd QT/SummerCamp/kuzya/src```
 2. Run the `generate.py` with key `-v` and number build _(MAJ.MIN.MIC)_.  For example:  ```$ python generate.py -v 2.1.12```
 3. Now you can compile **Kuzya**
-
-To build Kuzya in your system, first of all, there should be installed Qt 5.8, QScintilla 2.4.9 and Microsoft Visual Studio Compiler 2015_64bit (MVSC 2015_64bit).
 
 ***
 # If you were using OS Linux
