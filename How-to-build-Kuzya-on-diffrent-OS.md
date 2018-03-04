@@ -38,9 +38,11 @@
 2. Download the latest version Scintilla from the link:  ```~$ wget https://sourceforge.net/projects/pyqt/files/QScintilla2/QScintilla-2.10.1/QScintilla_gpl-2.10.1.zip```
 3. Install the utility to unpack the Scintilla:  ```~$ sudo apt-get install unzip```
 4. Unpacking Scintilla downloaded:  ```~$ unzip QScintilla_gpl-2.10.1.zip```
-5. Go to the repository where we have to unpack file and build where we have folder with the file "qmake", for example:  ```~$ cd QScintilla_gpl-2.10.1/Qt4Qt5``` and run `qmake`
+5. Go to the repository where we have to unpack file and build where we have folder with the file "qmake", for example:  ```~$ cd QScintilla_gpl-2.10.1/Qt4Qt5``` and run `qmake`.
 6. Used for compiling code: ```~$make -j 4 ```
 7. Install the Scintilla: ```~$sudo make install```
+
+  *Note:  If any troubles appears, in 5 or(and) 6 step, try to perform it using Qt terminal. If trouble appears at step 7 You have to run Qt as _**root**_: ```~$ sudo ./<path_to_Qt>/Qt/Tools/QtCreator/bin/qtcreator ```
 
 
 ### Third things third — run Python script which specified version
@@ -51,6 +53,9 @@
 5. Used for compiling code: ```~$make -j 4 ```
 6. Install the Scintilla: ```~$sudo make install```
 7. Run ***Kuzya***
+
+*Note: If any troubles appears, in 4 or(and) 5 step, try to perform it using Qt terminal. If trouble appears at step 6 You have to run Qt as _**root**_: ```~$ sudo ./<path_to_Qt>/Qt/Tools/QtCreator/bin/qtcreator ```
+
 
 ***
 # If you were using Mac OS X
